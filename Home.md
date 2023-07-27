@@ -8,6 +8,9 @@ This addresses the challenge of students facing difficulty in finding compatible
 ## In Scope
 ### Features to be implemented are:
 - User Registration: Students can sign up and create profiles with their academic details, interests, and availability.
+[Software develpment.pdf](https://github.com/Bkamauke/softwaredevelopment/files/12188866/Software.develpment.pdf)
+
+
 - Study Group Creation: Students can form or join study groups based on their courses and academic preferences.
 - Study Resources Sharing: Academate will allow users to share study materials, notes, and resources within their study groups.
 - Communication Tools: chat and discussion for seamless interaction within study groups.
