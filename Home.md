@@ -1,2 +1,2 @@
-Welcome to the softwaredevelopment wiki!
 # Simple Web Project
+## A web based study group matching platform for students.
