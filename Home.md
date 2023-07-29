@@ -13,7 +13,6 @@ This addresses the challenge of students facing difficulty in finding compatible
 - Communication Tools: chat and discussion for seamless interaction within study groups.
 
 ## Risks
-[Software develpment v2.pdf](https://github.com/Bkamauke/softwaredevelopment/files/12207609/Software.develpment.v2.pdf)
 - Competition from other study group matching platforms.
 - Resistance from students who are not interested in using a web-based platform.
 - The cost of internet access.
