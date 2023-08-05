@@ -24,4 +24,22 @@ This addresses the challenge of students facing difficulty in finding compatible
 ![image](https://github.com/Bkamauke/softwaredevelopment/assets/75075717/bd6fab9d-376b-4bdf-9cfe-d6856e5a2eef)
 ### Data Driven Models (DFD)
 ![image](https://github.com/Bkamauke/softwaredevelopment/assets/75075717/4d7b5d38-af1a-4eab-8dd5-ed5ae0f4f1cd)
+### Flow Charts
+**user registration**
 
+![userflowchart](https://github.com/Bkamauke/softwaredevelopment/assets/75075717/4e4497aa-3681-4d2c-8d78-b356a4707167)
+
+**message/study Resource sharing**
+
+![shareflow](https://github.com/Bkamauke/softwaredevelopment/assets/75075717/b4a78bb1-2bca-4a6e-9440-8b9dcdbcce95)
+
+**StudyGroup Management**
+
+![studygroup](https://github.com/Bkamauke/softwaredevelopment/assets/75075717/2d982d85-9c53-4f34-bbfd-00c5ea135ded)
+
+**User Management**
+
+![userflow](https://github.com/Bkamauke/softwaredevelopment/assets/75075717/eddea8f2-b7d9-45b6-a48c-34bcc11f5a4b)
+
+### Sequence Diagram
+![sequencediagram](https://github.com/Bkamauke/softwaredevelopment/assets/75075717/b32c1e53-80d6-46e5-af66-f93e04826d34)
