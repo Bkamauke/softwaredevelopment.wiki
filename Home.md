@@ -7,14 +7,21 @@ This addresses the challenge of students facing difficulty in finding compatible
 
 ## In Scope
 ### Features to be implemented are:
-- User Registration: Students can sign up and create profiles with their academic details, interests, and availability.
-- Study Group Creation: Students can form or join study groups based on their courses and academic preferences.
-- Study Resources Sharing: Academate will allow users to share study materials, notes, and resources within their study groups.
-- Communication Tools: chat and discussion for seamless interaction within study groups.
+- User Management: Students can sign up and create profiles with their academic details and interests.
+- Study Group management: Students can form or join study groups based on their courses and academic preferences.
+- Study Resource management: Academate will allow users to share study materials, notes, and resources within their study groups.
+- Communication management: chat and discussion for seamless interaction within study groups.
 
 ## Risks
 - Competition from other study group matching platforms.
 - Resistance from students who are not interested in using a web-based platform.
 - The cost of internet access.
-### Assignment 2
-[Software develpment v2.pdf](https://github.com/Bkamauke/softwaredevelopment/files/12207609/Software.develpment.v2.pdf)
+##  Assignment 2
+### ACADEMATE ARCHITECTURAL DIAGRAMS
+### Class diagram
+![ClassDiagram](https://github.com/Bkamauke/softwaredevelopment/assets/75075717/9c0c517c-fa64-4da6-84a7-39d7de3d3539)
+### Use Case Diagram
+![image](https://github.com/Bkamauke/softwaredevelopment/assets/75075717/bd6fab9d-376b-4bdf-9cfe-d6856e5a2eef)
+### Data Driven Models (DFD)
+![image](https://github.com/Bkamauke/softwaredevelopment/assets/75075717/4d7b5d38-af1a-4eab-8dd5-ed5ae0f4f1cd)
+
